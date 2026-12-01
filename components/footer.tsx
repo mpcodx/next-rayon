@@ -1,7 +1,8 @@
-import { Facebook, Twitter, Instagram, Linkedin, Github, Mail, Phone, MapPin, ExternalLink, QrCode } from "lucide-react"
+import { Facebook, Instagram, Linkedin, Mail, Phone, MapPin, ExternalLink } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_URI, GOOGLE_BUSINESS_URL } from "@/lib/seo"
+import NewsletterForm from "@/components/newsletter-form"
 
 export default function Footer() {
   return (
@@ -32,10 +33,6 @@ export default function Footer() {
                   <Facebook size={20} />
                   <span className="sr-only">Facebook</span>
                 </a>
-                <a href="#" className="text-gray-400 hover:text-cyan-300 transition-colors">
-                  <Twitter size={20} />
-                  <span className="sr-only">Twitter</span>
-                </a>
                 <a
                   href="https://www.instagram.com/rayonwebsolutions/"
                   target="_blank"
@@ -53,10 +50,6 @@ export default function Footer() {
                 >
                   <Linkedin size={20} />
                   <span className="sr-only">LinkedIn</span>
-                </a>
-                <a href="#" className="text-gray-400 hover:text-cyan-300 transition-colors">
-                  <Github size={20} />
-                  <span className="sr-only">GitHub</span>
                 </a>
               </div>
             </div>
@@ -138,16 +131,7 @@ export default function Footer() {
             <div>
               <h3 className="text-lg font-semibold mb-6 text-white">Subscribe</h3>
               <p className="text-gray-300/85 mb-4">Subscribe to our newsletter to receive updates and tech insights.</p>
-              <div className="space-y-3">
-                <input
-                  type="email"
-                  placeholder="Your email address"
-                  className="flex h-11 w-full rounded-xl border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-base text-white ring-offset-background placeholder:text-slate-400/85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/70 focus-visible:ring-offset-1 focus-visible:ring-offset-slate-950 focus-visible:border-cyan-300/60 md:text-sm"
-                />
-                <button className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 px-4 py-2 text-sm font-semibold text-white transition-all duration-300 hover:from-cyan-400 hover:to-blue-500 active:scale-[0.98]">
-                  Subscribe
-                </button>
-              </div>
+              <NewsletterForm variant="compact" source="Footer" />
             </div>
           </div>
 

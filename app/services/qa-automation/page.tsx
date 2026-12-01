@@ -45,16 +45,18 @@ export default function QAAutomationPage() {
     ],
     caseStudies: [
       {
-        title: "Automated Testing Framework",
-        description: "Custom testing framework for automated regression testing of a complex SaaS platform.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "90% reduction in regression testing time",
+        title: "Australian Copyright Council Accessibility & QA",
+        description: "End-to-end accessibility verification, cross-browser QA, and structural content testing for a public legal service portal.",
+        image: "/projects/p4.png?height=600&width=800",
+        results: "Consistent cross-device readability & trust",
+        href: "/projects/australian-copyright-council",
       },
       {
-        title: "E-commerce Performance Optimization",
-        description: "Performance testing and optimization for a high-traffic e-commerce website during peak seasons.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "60% improvement in page load times",
+        title: "Allen & Unwin Multi-Audience Portal QA",
+        description: "Regression and performance auditing across large book catalogs, event pages, and submission workflows.",
+        image: "/projects/p1.png?height=600&width=800",
+        results: "Reliable releases across high-volume catalog pages",
+        href: "/projects/allen-and-unwin",
       },
     ],
     faqs: [

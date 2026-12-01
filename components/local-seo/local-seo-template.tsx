@@ -25,7 +25,17 @@ import {
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE_URL } from "@/lib/seo"
+import {
+  BUSINESS_COORDINATES,
+  BUSINESS_COUNTRY,
+  BUSINESS_LOCALITY,
+  BUSINESS_REGION,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  DEFAULT_OG_IMAGE_URL,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/seo"
 
 export interface LocalSeoPageProps {
   locationName: string
@@ -151,18 +161,18 @@ export default function LocalSeoTemplate({
         logo: DEFAULT_OG_IMAGE_URL,
         image: DEFAULT_OG_IMAGE_URL,
         description: description,
-        telephone: "+1 (123) 456-7890",
-        email: "info@rayonweb.com",
+        telephone: CONTACT_PHONE,
+        email: CONTACT_EMAIL,
         address: {
           "@type": "PostalAddress",
-          addressLocality: isIndianLocation ? locationName : "Mohali",
-          addressRegion: isIndianLocation ? "Punjab" : "Punjab",
-          addressCountry: isIndianLocation ? "India" : "India",
+          addressLocality: BUSINESS_LOCALITY,
+          addressRegion: BUSINESS_REGION,
+          addressCountry: BUSINESS_COUNTRY,
         },
         geo: {
           "@type": "GeoCoordinates",
-          latitude: "30.7046",
-          longitude: "76.7179",
+          latitude: BUSINESS_COORDINATES.latitude,
+          longitude: BUSINESS_COORDINATES.longitude,
         },
         areaServed: [region, "Worldwide"],
         priceRange: "$$",

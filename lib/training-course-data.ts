@@ -254,6 +254,6 @@ export const trainingCourseCategories: TrainingCourseCategory[] = [
 
 export const trainingContactDetails = {
   email: "info@rayonweb.com",
-  phone: "+1 (123) 456-7890",
-  location: "Online, Worldwide",
+  phone: "+91 7073-12-7076",
+  location: "Mohali, Punjab & Online Worldwide",
 }

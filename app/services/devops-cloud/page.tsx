@@ -42,16 +42,18 @@ export default function DevOpsCloudPage() {
     ],
     caseStudies: [
       {
-        title: "Cloud Migration",
-        description: "Migration of legacy systems to AWS cloud infrastructure with CI/CD pipeline implementation.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "70% reduction in infrastructure costs",
+        title: "Banking Quest High-Concurrency Platform",
+        description: "Cloud infrastructure and caching architecture supporting courses, mock tests, and tutorials for 500,000+ learners.",
+        image: "/projects/p6.png?height=600&width=800",
+        results: "Reliable uptime under peak exam traffic",
+        href: "/projects/banking-quest",
       },
       {
-        title: "Kubernetes Deployment",
-        description: "Implementation of Kubernetes for a high-traffic e-commerce platform to improve scalability.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "99.99% uptime and 3x faster deployments",
+        title: "Toolsy Edge & Utility Platform",
+        description: "Fast, containerized Next.js deployment pipeline powering 40+ SEO, PDF, and AI developer utilities.",
+        image: "/projects/toolsy.png?height=600&width=800",
+        results: "Zero-downtime automated CI/CD releases",
+        href: "/projects/toolsy",
       },
     ],
     faqs: [

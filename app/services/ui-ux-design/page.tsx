@@ -44,16 +44,18 @@ export default function UIUXDesignPage() {
     ],
     caseStudies: [
       {
-        title: "Banking App Redesign",
-        description: "Complete redesign of a banking application with focus on user experience and accessibility.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "40% increase in user engagement",
+        title: "Murdoch Books Lifestyle Showcase",
+        description: "Visually rich editorial browsing and responsive category architecture for gardening, cookery, and lifestyle titles.",
+        image: "/projects/p3.png?height=600&width=800",
+        results: "Clearer discovery across seasonal releases",
+        href: "/projects/murdoch-books",
       },
       {
-        title: "E-commerce UX Overhaul",
-        description: "Comprehensive UX improvement for an e-commerce platform to streamline the shopping experience.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "25% increase in conversion rate",
+        title: "Affirm Press Editorial Experience",
+        description: "Clean, reader-focused layout system highlighting Australian authors, books, campaigns, and submissions.",
+        image: "/projects/p5.png?height=600&width=800",
+        results: "Improved content discoverability across devices",
+        href: "/projects/affirm-press",
       },
     ],
     faqs: [

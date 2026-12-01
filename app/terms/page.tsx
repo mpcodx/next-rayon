@@ -1,41 +1,51 @@
 import LegalHero from "@/components/legal/legal-hero"
 import LegalContent from "@/components/legal/legal-content"
-import { getPageMetadata } from "@/lib/seo"
+import { CONTACT_EMAIL, SITE_NAME, SITE_URL, getPageMetadata } from "@/lib/seo"
 
 export const metadata = getPageMetadata("/terms")
 
 export default function TermsPage() {
   const pageData = {
     title: "Terms of Use",
-    lastUpdated: "May 1, 2023",
+    lastUpdated: "December 1, 2026",
     content: [
       {
-        heading: "Introduction",
-        text: "These terms and conditions outline the rules and regulations for the use of Rayon Web Solutions' website. By accessing this website, we assume you accept these terms and conditions in full. Do not continue to use Rayon Web Solutions' website if you do not accept all of the terms and conditions stated on this page.",
+        heading: "1. Acceptance of Terms",
+        paragraphs: [
+          `These Terms of Use govern your access to and use of ${SITE_NAME}'s website (${SITE_URL}). By accessing or using this website, you agree to comply with these terms and all applicable laws. If you do not agree with any part of these terms, please discontinue use of the website.`,
+        ],
       },
       {
-        heading: "Intellectual Property Rights",
-        text: "Unless otherwise stated, Rayon Web Solutions and/or its licensors own the intellectual property rights for all material on this website. All intellectual property rights are reserved. You may view and/or print pages from the website for your own personal use subject to restrictions set in these terms and conditions.",
+        heading: "2. Intellectual Property Rights",
+        paragraphs: [
+          `Unless otherwise noted, ${SITE_NAME} and its licensors own all intellectual property rights in the articles, code samples, architecture diagrams, case studies, graphics, and brand assets published on this website. You may read, reference, and share links to our public pages for personal or non-commercial evaluation, provided attribution is preserved and content is not republished or scraped without prior written consent.`,
+        ],
       },
       {
-        heading: "Restrictions",
-        text: "You are specifically restricted from: publishing any website material in any media; selling, sublicensing and/or otherwise commercializing any website material; publicly performing and/or showing any website material; using this website in any way that is, or may be, damaging to this website; using this website in any way that impacts user access to this website.",
+        heading: "3. Acceptable Use",
+        bullets: [
+          "Do not copy, scrape, mirror, or republish substantial portions of website articles or technical guides for commercial redistribution.",
+          "Do not probe, disrupt, overload, or attempt unauthorized access to website APIs, forms, or hosting infrastructure.",
+          "Do not submit automated spam, malicious payloads, or misleading inquiries through our contact, careers, or training forms.",
+        ],
       },
       {
-        heading: "Your Content",
-        text: "In these terms and conditions, 'your content' means any audio, video, text, images or other material you choose to display on this website. By displaying your content, you grant Rayon Web Solutions a non-exclusive, worldwide, irrevocable, royalty-free, sublicensable license to use, reproduce, adapt, publish, translate and distribute it in any and all media.",
+        heading: "4. Editorial Content & Third-Party Links",
+        paragraphs: [
+          "Technical blog posts, checklists, and architecture guides are provided for educational and informational purposes. While we keep guides accurate and up to date, implementation outcomes depend on your system constraints. External links and third-party advertisements (including Google AdSense) are provided independently and are governed by their respective providers' terms and privacy policies.",
+        ],
       },
       {
-        heading: "No Warranties",
-        text: "This website is provided 'as is' with no warranties, expressed or implied. Rayon Web Solutions makes no representations or warranties of any kind concerning the website, expressed, implied, statutory or otherwise, including, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, or the absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not discoverable.",
+        heading: "5. Limitation of Liability",
+        paragraphs: [
+          `This website and its informational materials are provided "as is" without warranties of any kind, whether express or implied. To the fullest extent permitted by applicable law, ${SITE_NAME} shall not be liable for any indirect, incidental, or consequential damages arising out of your use of, or inability to use, this website.`,
+        ],
       },
       {
-        heading: "Limitation of Liability",
-        text: "In no event shall Rayon Web Solutions, nor any of its officers, directors and employees, be liable to you for anything arising out of or in any way connected with your use of this website, whether such liability is under contract, tort or otherwise, and Rayon Web Solutions, including its officers, directors and employees shall not be liable for any indirect, consequential or special liability arising out of or in any way related to your use of this website.",
-      },
-      {
-        heading: "Governing Law & Jurisdiction",
-        text: "These terms will be governed by and construed in accordance with the laws of the United States, and you submit to the non-exclusive jurisdiction of the state and federal courts located in California for the resolution of any disputes.",
+        heading: "6. Governing Law & Contact",
+        paragraphs: [
+          `These Terms of Use are governed by the laws of India, with jurisdiction in the courts of Mohali / Punjab, India. Client engineering engagements are governed by their respective executed Master Services Agreements (MSA) or Statements of Work (SOW). Questions regarding these terms may be directed to ${CONTACT_EMAIL}.`,
+        ],
       },
     ],
   }

@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: LocalSeoPageProps): Promise<M
     path: `/${loc.slug}`,
     keywords: loc.keywords,
     imageAlt: `Web development services in ${loc.locationName} - Rayon Web Solutions`,
+    noIndex: true,
   })
 }
 

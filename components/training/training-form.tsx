@@ -178,7 +178,7 @@ Message: ${formData.message || "N/A"}
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+1 (123) 456-7890"
+                      placeholder="+91 98765 43210"
                       className="text-white"
                     />
                   </div>

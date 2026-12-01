@@ -44,16 +44,20 @@ export default function WebDevelopmentPage() {
     ],
     caseStudies: [
       {
-        title: "E-commerce Platform",
-        description: "A full-featured e-commerce platform with custom product configurator and payment integration.",
+        title: "Allen & Unwin Publishing Platform",
+        description:
+          "Responsive publisher web architecture supporting book discovery, author profiles, media resources, and submission workflows.",
         image: "/projects/p1.png?height=600&width=800",
-        results: "200% increase in online sales",
+        results: "Streamlined catalog discovery for readers & trade partners",
+        href: "/projects/allen-and-unwin",
       },
       {
-        title: "E-commerce Platform",
-        description: "A full-featured e-commerce platform with custom product configurator and payment integration.",
-        image: "/projects/p2.png?height=600&width=800",
-        results: "50% increase in lead generation",
+        title: "DiMO Book Publishing Software",
+        description:
+          "Web-based SaaS dashboard for managing book production stages, catalogs, operational reporting, and team workflows.",
+        image: "/projects/p7.png?height=600&width=800",
+        results: "Modular dashboard architecture across publishing teams",
+        href: "/projects/dimo-book-publishing-software",
       },
     ],
     faqs: [

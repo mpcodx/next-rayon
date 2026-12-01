@@ -10,6 +10,7 @@ interface CaseStudy {
   description: string
   image: string
   results: string
+  href?: string
 }
 
 interface ServiceCaseStudiesProps {
@@ -59,7 +60,7 @@ export default function ServiceCaseStudies({ caseStudies }: ServiceCaseStudiesPr
                 <div className="mb-6 px-4 py-2 bg-gradient-to-r from-purple-600/20 to-blue-600/20 rounded-full inline-block">
                   <span className="text-purple-400 font-medium">Results: {caseStudy.results}</span>
                 </div>
-                <Link href="/projects" className="flex items-center text-purple-500 font-medium group">
+                <Link href={caseStudy.href || "/projects"} className="flex items-center text-purple-500 font-medium group">
                   <span>View Case Study</span>
                   <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                 </Link>

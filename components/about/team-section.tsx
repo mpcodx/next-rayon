@@ -185,33 +185,44 @@ export default function TeamSection() {
                   {/* Gradient Overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
 
-                  {/* Social icons on Hover */}
-                  <div className="absolute bottom-4 left-0 right-0 flex justify-center space-x-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <a
-                      href={member.social.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
-                    >
-                      <Linkedin className="h-5 w-5 text-white" />
-                    </a>
-                    <a
-                      href={member.social.twitter}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
-                    >
-                      <Twitter className="h-5 w-5 text-white" />
-                    </a>
-                    <a
-                      href={member.social.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
-                    >
-                      <Github className="h-5 w-5 text-white" />
-                    </a>
-                  </div>
+                  {/* Social icons on Hover (render only verified links) */}
+                  {(member.social.linkedin !== "#" || member.social.twitter !== "#" || member.social.github !== "#") && (
+                    <div className="absolute bottom-4 left-0 right-0 flex justify-center space-x-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      {member.social.linkedin !== "#" && (
+                        <a
+                          href={member.social.linkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${member.name} LinkedIn`}
+                          className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
+                        >
+                          <Linkedin className="h-5 w-5 text-white" />
+                        </a>
+                      )}
+                      {member.social.twitter !== "#" && (
+                        <a
+                          href={member.social.twitter}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${member.name} Twitter`}
+                          className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
+                        >
+                          <Twitter className="h-5 w-5 text-white" />
+                        </a>
+                      )}
+                      {member.social.github !== "#" && (
+                        <a
+                          href={member.social.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${member.name} GitHub`}
+                          className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
+                        >
+                          <Github className="h-5 w-5 text-white" />
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 <div className="p-6">

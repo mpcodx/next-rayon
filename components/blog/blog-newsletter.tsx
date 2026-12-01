@@ -1,9 +1,8 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
 import { Mail } from "lucide-react"
+import NewsletterForm from "@/components/newsletter-form"
 
 export default function BlogNewsletter() {
   return (
@@ -39,16 +38,7 @@ export default function BlogNewsletter() {
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-10">
               Stay updated with the latest insights, trends, and news in technology and digital innovation.
             </p>
-            <div className="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
-              <Input
-                type="email"
-                placeholder="Your email address"
-                className="bg-gray-800 border-gray-700 text-white py-6 px-4 rounded-full"
-              />
-              <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white py-6 rounded-full">
-                Subscribe
-              </Button>
-            </div>
+            <NewsletterForm variant="banner" source="Blog Newsletter" />
           </div>
         </motion.div>
       </div>

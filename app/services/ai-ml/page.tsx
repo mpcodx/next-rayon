@@ -82,32 +82,36 @@ export default function AIMLPage() {
 
   const caseStudies = [
     {
-      title: "E-commerce Product Recommendation Engine",
+      title: "Toolsy AI & SEO Utility Suite",
       description:
-        "Developed a sophisticated recommendation system that increased average order value by 28% and improved customer engagement.",
-      image: "/placeholder.svg?height=400&width=600",
-      results: "28% higher average order value",
+        "Built a fast, searchable catalog of 40+ AI, SEO, developer, and PDF utilities designed for creators and engineering workflows.",
+      image: "/projects/toolsy.png?height=400&width=600",
+      results: "40+ free utilities across 10+ categories",
+      href: "/projects/toolsy",
     },
     {
-      title: "Healthcare Document Processing System",
+      title: "DiMO Publishing Workflow Intelligence",
       description:
-        "Created an AI-powered system that automatically extracts and categorizes information from medical documents, reducing processing time by 75%.",
-      image: "/placeholder.svg?height=400&width=600",
-      results: "75% faster document processing",
+        "Structured catalog metadata, production tracking, and automated reporting workflows for modern book publishing teams.",
+      image: "/projects/p7.png?height=400&width=600",
+      results: "Unified production visibility across titles",
+      href: "/projects/dimo-book-publishing-software",
     },
     {
-      title: "Intelligent Customer Support Chatbot",
+      title: "Banking Quest Learning & Assessment Workflows",
       description:
-        "Implemented a conversational AI solution that handles 65% of customer inquiries without human intervention, improving response times and customer satisfaction.",
-      image: "/placeholder.svg?height=400&width=600",
-      results: "65% automated inquiry resolution",
+        "Scalable online assessment, mock test, and course discovery experiences serving banking professionals across India.",
+      image: "/projects/p6.png?height=400&width=600",
+      results: "500,000+ learners supported online",
+      href: "/projects/banking-quest",
     },
     {
-      title: "Demand Forecasting for Retail Operations",
+      title: "Allen & Unwin Aotearoa NZ Content Discovery",
       description:
-        "Built a forecasting pipeline that improved inventory planning accuracy by 32% and reduced stockouts during peak demand periods.",
-      image: "/placeholder.svg?height=400&width=600",
-      results: "32% improvement in planning accuracy",
+        "Structured book, author, and prize taxonomy enabling fast content search and catalog promotion across audiences.",
+      image: "/projects/p2.png?height=400&width=600",
+      results: "Improved title & author discoverability",
+      href: "/projects/allen-and-unwin-aotearoa-nz",
     },
   ]
 

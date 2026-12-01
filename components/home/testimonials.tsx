@@ -10,6 +10,7 @@ const testimonials = [
       "We've worked with Rayon Web Solutions for over five years. Their team is reliable, technically sharp, and consistently strong across Django, PostgreSQL, AWS, React, and Tailwind delivery.",
     author: "Varun Gulati",
     position: "President & CTO",
+    initials: "VG",
     image: "/2x2_1_FfnZ0k4.jpeg?height=100&width=100",
   },
   {
@@ -17,21 +18,21 @@ const testimonials = [
       "Rayon delivered our mobile app ahead of schedule with clear sprint communication and excellent engineering quality from start to launch.",
     author: "Michael Chen",
     position: "CTO, Health Tech Startup",
-    image: "/placeholder.svg?height=100&width=100",
+    initials: "MC",
   },
   {
     quote:
       "Their LMS engineering expertise helped us scale to thousands of students while improving platform performance and reliability.",
     author: "Emily Rodriguez",
     position: "Director, Educational Institute",
-    image: "/placeholder.svg?height=100&width=100",
+    initials: "ER",
   },
   {
     quote:
       "The DevOps modernization reduced deployment time by 70% and improved system stability significantly. Rayon became a trusted long-term partner.",
     author: "David Wilson",
     position: "VP of Engineering, SaaS Company",
-    image: "/placeholder.svg?height=100&width=100",
+    initials: "DW",
   },
 ]
 
@@ -97,14 +98,18 @@ export default function Testimonials() {
                     <div className="flex justify-center mb-6">
                       <div className="relative">
                         <Quote className="absolute -top-2 -left-2 h-8 w-8 text-cyan-300 transform -scale-x-100" />
-                        <div className="h-20 w-20 rounded-full overflow-hidden border-4 border-cyan-400/60">
-                          <Image
-                            src={testimonial.image || "/placeholder.svg"}
-                            alt={testimonial.author}
-                            width={100}
-                            height={100}
-                            className="object-cover"
-                          />
+                        <div className="h-20 w-20 rounded-full overflow-hidden border-4 border-cyan-400/60 bg-gradient-to-br from-cyan-600/30 to-blue-700/40 flex items-center justify-center">
+                          {testimonial.image ? (
+                            <Image
+                              src={testimonial.image}
+                              alt={testimonial.author}
+                              width={100}
+                              height={100}
+                              className="object-cover"
+                            />
+                          ) : (
+                            <span className="text-xl font-bold text-cyan-100">{testimonial.initials}</span>
+                          )}
                         </div>
                       </div>
                     </div>

@@ -45,17 +45,20 @@ export default function LMSIntegrationPage() {
     ],
     caseStudies: [
       {
-        title: "Learning Management System",
+        title: "Banking Quest Certification LMS",
         description:
-          "Custom LMS with course creation, student management, and payment processing for an educational institution.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "10,000+ students onboarded in first year",
+          "IIBF-accredited online banking education platform supporting courses, mock tests, live batches, and enterprise learning.",
+        image: "/projects/p6.png?height=600&width=800",
+        results: "500,000+ banking professionals empowered",
+        href: "/projects/banking-quest",
       },
       {
-        title: "Corporate Training Platform",
-        description: "Integrated training platform with CRM and HR systems for a multinational corporation.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "85% completion rate for mandatory training",
+        title: "Australian Copyright Council Resource Portal",
+        description:
+          "Accessible legal education and training hub helping creators, educators, and organizations navigate copyright resources.",
+        image: "/projects/p4.png?height=600&width=800",
+        results: "Streamlined public training & resource discovery",
+        href: "/projects/australian-copyright-council",
       },
     ],
     faqs: [

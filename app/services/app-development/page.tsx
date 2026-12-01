@@ -45,16 +45,18 @@ export default function AppDevelopmentPage() {
     ],
     caseStudies: [
       {
-        title: "Health & Fitness App",
-        description: "Cross-platform mobile application for tracking workouts, nutrition, and health metrics.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "100,000+ downloads in first month",
+        title: "PlayQuizNow Interactive App",
+        description: "Responsive, fast-loading quiz application engineered for mobile browsers, instant scoring, and social sharing.",
+        image: "/projects/p8.png?height=600&width=800",
+        results: "High repeat engagement across mobile devices",
+        href: "/projects/playquiznow",
       },
       {
-        title: "E-commerce Mobile App",
-        description: "Native shopping application with AR product visualization and seamless checkout experience.",
-        image: "/placeholder.svg?height=600&width=800",
-        results: "35% increase in mobile sales",
+        title: "DiMO Publishing Web Application",
+        description: "Cross-device SaaS application for managing book production tasks, catalog records, and operational reporting.",
+        image: "/projects/p7.png?height=600&width=800",
+        results: "Unified workflow tracking across publishing teams",
+        href: "/projects/dimo-book-publishing-software",
       },
     ],
     faqs: [
