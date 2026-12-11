@@ -1,111 +1,101 @@
-"use client"
-
-import { useState } from "react"
-import { motion } from "framer-motion"
+import Link from "next/link"
+import { ArrowRight, Globe, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Mail, Sparkles } from "lucide-react"
-import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog"
-import JobApplicationForm from "@/components/careers/job-application-form"
+import { DEFAULT_APPLICATION_MAILTO, RECRUITMENT_EMAIL } from "@/lib/careers-data"
 
 export default function CareersCTA() {
-  const [isModalOpen, setIsModalOpen] = useState(false)
-
-  const scrollToOpenings = () => {
-    document.getElementById("openings")?.scrollIntoView({ behavior: "smooth" })
-  }
-
   return (
-    <section className="py-20">
+    <section aria-labelledby="careers-final-cta-heading" className="py-16 lg:py-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="relative rounded-3xl overflow-hidden border border-cyan-500/30"
-        >
-          <div className="absolute inset-0 bg-gradient-to-r from-cyan-950/40 via-blue-950/30 to-gray-950/90 z-0"></div>
+        <div className="glass-card relative rounded-3xl border border-white/15 overflow-hidden p-8 sm:p-12 lg:p-16 text-center">
+          <div
+            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-transparent to-blue-600/10"
+            aria-hidden="true"
+          />
 
-          {/* Animated background elements */}
-          <div className="absolute inset-0 z-0 overflow-hidden">
-            <div className="absolute -top-40 -right-40 w-80 h-80 bg-cyan-600 rounded-full opacity-20 blur-3xl animate-pulse-slow"></div>
-            <div
-              className="absolute -bottom-40 -left-40 w-80 h-80 bg-purple-600 rounded-full opacity-20 blur-3xl animate-pulse-slow"
-              style={{ animationDelay: "2s" }}
-            ></div>
-          </div>
+          <div className="relative z-10 max-w-3xl mx-auto space-y-6">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-300">
+              December 2026 Recruitment
+            </p>
 
-          <div className="relative z-10 py-16 px-8 md:py-24 md:px-16 text-center">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-xs font-semibold uppercase tracking-wider mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
-              Actively Hiring Freshers • Open Now
-            </div>
-
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold mb-4 text-white leading-tight">
-              Ready to Build the Future with <span className="gradient-text">Rayon Web?</span>
+            <h2
+              id="careers-final-cta-heading"
+              className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+            >
+              Ready to Build Your Career <span className="gradient-text">With Us?</span>
             </h2>
 
-            <p className="text-base sm:text-lg font-bold text-cyan-300 max-w-2xl mx-auto mb-4">
-              Frontend Developer (Fresher) role is open now for 2024, 2025 &amp; 2026 Batch.
+            <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
+              Take the next step in your professional journey. Submit your resume and introduce us to your skills and
+              experience.
             </p>
 
-            <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
-              Whether you are graduating this year or preparing for your next engineering leap, submit your application directly online or share your resume with our recruitment team.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
               <Button
-                onClick={() => setIsModalOpen(true)}
-                className="bg-gradient-to-r from-cyan-600 via-blue-600 to-purple-600 hover:from-cyan-500 hover:to-purple-500 text-white px-8 py-6 text-base rounded-full shadow-lg shadow-cyan-600/30 font-semibold"
+                asChild
+                className="h-12 w-full sm:w-auto rounded-full px-8 text-base font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-lg shadow-cyan-950/50"
               >
-                Apply Online Now
-                <ArrowRight className="ml-2 h-5 w-5" />
+                <a href={DEFAULT_APPLICATION_MAILTO}>
+                  <Mail className="mr-2 h-4 w-4" aria-hidden="true" />
+                  <span>Apply Now</span>
+                </a>
               </Button>
 
               <Button
-                onClick={scrollToOpenings}
+                asChild
                 variant="outline"
-                className="group px-8 py-6 text-base rounded-full border-gray-700 hover:bg-gray-800 text-white flex items-center gap-2"
+                className="h-12 w-full sm:w-auto rounded-full px-8 text-base font-semibold border-white/20 bg-slate-900/70 hover:bg-slate-800/90 text-gray-100 hover:text-white"
               >
-                <span>View Job Requirements</span>
+                <a href="#open-positions">
+                  <span>Review Open Positions</span>
+                  <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                </a>
               </Button>
-
-              <a
-                href="mailto:hr@rayonweb.com?subject=Job%20Application%3A%20Frontend%20Developer%20(Fresher)%20-%20Rayon%20Web%20Solutions"
-                className="inline-flex items-center gap-2 px-6 py-3.5 text-sm text-cyan-400 hover:text-cyan-300 underline font-medium"
-              >
-                <Mail className="h-4 w-4" />
-                <span>Or email hr@rayonweb.com directly</span>
-              </a>
             </div>
+
+            {/* Official Email & Website Details */}
+            <div className="pt-6 mt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-sm text-gray-300">
+              <a
+                href={DEFAULT_APPLICATION_MAILTO}
+                className="inline-flex items-center gap-2 hover:text-cyan-300 transition-colors"
+              >
+                <Mail className="h-4 w-4 text-cyan-300" aria-hidden="true" />
+                <span>
+                  Email: <strong className="font-semibold text-white">{RECRUITMENT_EMAIL}</strong>
+                </span>
+              </a>
+
+              <Link href="/" className="inline-flex items-center gap-2 hover:text-cyan-300 transition-colors">
+                <Globe className="h-4 w-4 text-cyan-300" aria-hidden="true" />
+                <span>
+                  Website: <strong className="font-semibold text-white">https://rayonweb.com</strong>
+                </span>
+              </Link>
+            </div>
+
+            {/* Internal Navigation Links */}
+            <nav
+              aria-label="Related company pages"
+              className="pt-2 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-gray-400"
+            >
+              <Link href="/about" className="hover:text-cyan-300 transition-colors">
+                About Us
+              </Link>
+              <Link href="/services" className="hover:text-cyan-300 transition-colors">
+                Services
+              </Link>
+              <Link href="/projects" className="hover:text-cyan-300 transition-colors">
+                Projects
+              </Link>
+              <Link href="/security" className="hover:text-cyan-300 transition-colors">
+                Security Practices
+              </Link>
+              <Link href="/contact" className="hover:text-cyan-300 transition-colors">
+                Contact
+              </Link>
+            </nav>
           </div>
-        </motion.div>
-
-        {/* Modal Dialog for Application */}
-        {isModalOpen && (
-          <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
-            <DialogContent className="sm:max-w-[620px] bg-gray-950/95 backdrop-blur-xl border border-cyan-500/30 text-white shadow-2xl p-6">
-              <DialogHeader>
-                <div className="flex items-center gap-2 mb-1">
-                  <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
-                    Fresher / Early Career Application
-                  </span>
-                </div>
-                <DialogTitle className="text-2xl font-bold text-white">
-                  Join Our <span className="gradient-text">Engineering Team</span>
-                </DialogTitle>
-                <DialogDescription className="text-gray-400 text-xs sm:text-sm">
-                  Complete the application form below. Our technical recruitment team will review your profile and contact you within 48 hours.
-                </DialogDescription>
-              </DialogHeader>
-
-              <JobApplicationForm
-                jobTitle="Frontend Developer (Fresher)"
-                onClose={() => setIsModalOpen(false)}
-              />
-            </DialogContent>
-          </Dialog>
-        )}
+        </div>
       </div>
     </section>
   )
