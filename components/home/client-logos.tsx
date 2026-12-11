@@ -1,12 +1,14 @@
 import Image from "next/image"
 
-const clients = [
-  { name: "AWS", logo: "/aws-cloud.svg?height=80&width=160" },
-  { name: "Client 2", logo: "/download.png?height=80&width=160" },
-  { name: "Lenovo", logo: "/lenovo-service-centre.jpg?height=80&width=160" },
-  { name: "Client 4", logo: "/rKXaODLl_400x400.jpg?height=80&width=160" },
-  { name: "Client 5", logo: "/client-5.png?height=80&width=160" },
-  { name: "Client 6", logo: "/unnamed.png?height=80&width=160" },
+const platforms = [
+  { name: "Amazon Web Services", logo: "/aws-cloud.svg" },
+  { name: "Google Cloud Platform", logo: "/technologies/gcp.jpeg" },
+  { name: "Microsoft Azure", logo: "/technologies/azure.png" },
+  { name: "Next.js", logo: "/technologies/next.png" },
+  { name: "React", logo: "/technologies/react.png" },
+  { name: "Python", logo: "/technologies/python.png" },
+  { name: "Docker", logo: "/technologies/docker.png" },
+  { name: "Kubernetes", logo: "/technologies/kubernetes.png" },
 ]
 
 export default function ClientLogos() {
@@ -15,13 +17,13 @@ export default function ClientLogos() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <div className="inline-flex items-center rounded-full border border-cyan-400/40 bg-cyan-500/10 px-4 py-1.5 text-sm text-cyan-200 mb-4">
-            Trusted Partnerships
+            Engineering Ecosystem
           </div>
           <h2 className="text-3xl font-bold mb-4">
-            Trusted by <span className="gradient-text">Leading Companies</span>
+            Platforms & <span className="gradient-text">Cloud Technologies</span>
           </h2>
           <p className="text-xl text-gray-300/85 max-w-3xl mx-auto">
-            Teams across industries trust Rayon Web Solutions for stable delivery and long-term engineering support.
+            Production systems built on proven cloud providers, modern web frameworks, and container infrastructure.
           </p>
         </div>
 
@@ -34,37 +36,21 @@ export default function ClientLogos() {
               msOverflowStyle: "none",
             }}
           >
-            {clients.map((client, index) => (
+            {[...platforms, ...platforms].map((platform, index) => (
               <div
-                key={index}
-                className="flex-shrink-0 flex items-center justify-center h-20 w-40 glass-card rounded-xl border border-white/15 p-4"
+                key={`${platform.name}-${index}`}
+                className="flex-shrink-0 flex items-center justify-center gap-3 h-20 w-48 glass-card rounded-xl border border-white/15 px-4 py-3"
                 style={{ willChange: "opacity, transform" }}
               >
                 <Image
-                  src={client.logo || "/placeholder.svg"}
-                  alt={client.name}
-                  width={160}
-                  height={80}
-                  className="max-h-full max-w-full object-contain filter grayscale hover:grayscale-0 transition-all duration-300"
+                  src={platform.logo}
+                  alt={platform.name}
+                  width={36}
+                  height={36}
+                  className="h-9 w-9 object-contain"
                   loading="lazy"
                 />
-              </div>
-            ))}
-
-            {clients.map((client, index) => (
-              <div
-                key={`duplicate-${index}`}
-                className="flex-shrink-0 flex items-center justify-center h-20 w-40 glass-card rounded-xl border border-white/15 p-4"
-                style={{ willChange: "opacity, transform" }}
-              >
-                <Image
-                  src={client.logo || "/placeholder.svg"}
-                  alt={client.name}
-                  width={160}
-                  height={80}
-                  className="max-h-full max-w-full object-contain filter grayscale hover:grayscale-0 transition-all duration-300"
-                  loading="lazy"
-                />
+                <span className="text-sm font-medium text-gray-200 whitespace-nowrap">{platform.name}</span>
               </div>
             ))}
           </div>

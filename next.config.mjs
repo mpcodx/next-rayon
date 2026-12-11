@@ -36,6 +36,33 @@ const nextConfig = {
 
   output: "standalone",
 
+  async redirects() {
+    const legacyLocationSlugs = [
+      "web-development-usa",
+      "web-development-uae",
+      "web-development-australia",
+      "web-development-uk",
+      "web-development-canada",
+      "web-development-singapore",
+      "web-development-germany",
+      "web-development-mohali",
+      "web-development-chandigarh",
+      "web-development-hanumangarh",
+      "web-development-sri-ganganagar",
+      "web-development-panchkula",
+      "web-development-delhi",
+      "web-development-mumbai",
+      "web-development-bangalore",
+      "web-development-worldwide",
+    ]
+
+    return legacyLocationSlugs.map((slug) => ({
+      source: `/${slug}`,
+      destination: "/software-development-company",
+      permanent: true,
+    }))
+  },
+
   turbopack: {
     root: __dirname,
   },

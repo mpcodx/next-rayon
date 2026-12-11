@@ -4,6 +4,7 @@ import SubServiceProcess from "@/components/services/sub-service-process"
 import SubServiceTechnologies from "@/components/services/sub-service-technologies"
 import SubServiceFAQ from "@/components/services/sub-service-faq"
 import SubServiceCTA from "@/components/services/sub-service-cta"
+import SubServiceBlueprint from "@/components/services/sub-service-blueprint"
 import { getPageMetadata } from "@/lib/seo"
 
 export const metadata = getPageMetadata("/services/web-development/cms-integration")
@@ -107,6 +108,7 @@ export default function CMSIntegrationPage() {
       <SubServiceProcess process={serviceData.process} />
       <SubServiceTechnologies technologies={serviceData.technologies} color={serviceData.color} />
       <SubServiceFAQ faqs={serviceData.faqs} />
+      <SubServiceBlueprint path="/services/web-development/cms-integration" />
       <SubServiceCTA />
     </div>
   )

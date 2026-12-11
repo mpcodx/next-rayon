@@ -34,9 +34,9 @@ const timelineEvents = [
   },
   {
     year: "Today",
-    title: "Industry Leader",
+    title: "Full-Lifecycle Product Partner",
     description:
-      "Now recognized as an industry leader with over 200 successful projects and a team of 50+ digital experts.",
+      "Delivering 80+ production web, SaaS, learning, and AI-enabled projects with integrated engineering, QA, and cloud operations.",
   },
 ]
 

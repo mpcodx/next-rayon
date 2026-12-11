@@ -60,8 +60,8 @@ const team = [
   },
   {
     name: "Ajay Kumar",
-    position: "AI/ML & Full Static Developer",
-    bio: "Ajay combines static web engineering with AI/ML implementation to deliver fast, intelligent user experiences.",
+    position: "AI/ML & Full-Stack Architect",
+    bio: "Ajay leads AI application engineering, Next.js App Router performance, and technical SEO architecture.",
     initials: "AK",
     icon: Briefcase,
     gradient: "from-green-600 to-emerald-600",

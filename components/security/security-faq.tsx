@@ -11,39 +11,39 @@ export default function SecurityFAQ() {
         "We implement multiple layers of security including encryption, access controls, and continuous monitoring. All data is encrypted both in transit and at rest using industry-standard protocols. We enforce strict access controls based on the principle of least privilege, and all access attempts are logged and monitored for suspicious activity.",
     },
     {
-      question: "What security certifications does Rayon Web Solutions maintain?",
+      question: "Which security frameworks and standards do you follow?",
       answer:
-        "We maintain several industry-leading certifications including ISO 27001, SOC 2 Type II, and are compliant with regulations such as GDPR, HIPAA, and PCI DSS where applicable. These certifications are regularly audited by third-party assessors to ensure ongoing compliance.",
+        "We build applications around OWASP Top 10 security controls, TLS 1.3 transport encryption, AES-256 storage encryption, least-privilege IAM, and privacy-by-design principles aligned with GDPR and India's DPDP Act. For clients pursuing formal SOC 2, ISO 27001, or HIPAA audits, we implement the required technical logging, access boundaries, and documentation.",
     },
     {
-      question: "How often do you perform security assessments?",
+      question: "How often do you perform security checks?",
       answer:
-        "We conduct regular security assessments including vulnerability scanning, penetration testing, and code reviews. Automated vulnerability scanning occurs daily, while comprehensive penetration tests are performed quarterly by independent security firms. Additionally, we perform security code reviews during each development cycle.",
+        "Automated dependency vulnerability scanning and static checks run in CI/CD on every pull request, alongside manual security code reviews during sprint delivery and pre-release OWASP verification checklists.",
     },
     {
       question: "What happens in case of a security incident?",
       answer:
-        "We have a comprehensive incident response plan in place. Our security team is available 24/7 to respond to alerts. In case of an incident, we immediately contain the threat, investigate the root cause, remediate the vulnerability, and notify affected parties as required by regulations and contracts. We also conduct post-incident reviews to prevent similar issues in the future.",
+        "We follow a structured incident response runbook: isolate affected services or credentials, inspect audit logs to identify root cause, ship and verify a patch, notify stakeholders transparently, and add regression tests to prevent recurrence.",
     },
     {
       question: "How do you handle data backups and disaster recovery?",
       answer:
-        "We maintain regular backups of all critical data, with incremental backups performed daily and full backups weekly. All backups are encrypted and stored in geographically distributed locations. Our disaster recovery plan is tested quarterly to ensure we can restore operations quickly in case of any disruption.",
+        "Production databases are configured with automated daily snapshots, point-in-time recovery where supported by the cloud provider (AWS RDS / managed PostgreSQL), encrypted off-instance storage, and documented restore verification.",
     },
     {
-      question: "Do you conduct security training for your employees?",
+      question: "How do you manage secrets and developer access?",
       answer:
-        "Yes, all employees undergo mandatory security awareness training upon joining and refresher courses quarterly. Specialized training is provided for developers, system administrators, and other technical roles. We also conduct regular phishing simulations and other security exercises to test and reinforce security awareness.",
+        "Secrets and API keys are never committed to source control; they are managed via environment vaults or cloud secrets managers with role-based access, mandatory MFA on repository/cloud accounts, and protected main branches.",
     },
     {
-      question: "How do you ensure third-party vendors meet your security standards?",
+      question: "How do you handle third-party libraries and vendors?",
       answer:
-        "We have a rigorous vendor assessment process that evaluates the security posture of all third-party vendors before engagement. This includes reviewing their security certifications, conducting security questionnaires, and in some cases, performing on-site assessments. We also include security requirements in all vendor contracts and perform regular reassessments.",
+        "We audit third-party dependencies using automated lockfile scanning (npm audit / pip-audit / Dependabot), prefer vetted cloud providers (AWS, GCP, Vercel), and keep third-party data sharing minimal.",
     },
     {
-      question: "What physical security measures do you have in place?",
+      question: "Where is client application data hosted?",
       answer:
-        "Our data centers and offices implement comprehensive physical security controls including 24/7 security personnel, biometric access controls, CCTV surveillance, and environmental monitoring. Access to server areas is strictly limited to authorized personnel and all access is logged and monitored.",
+        "Client applications and databases are deployed on the client's chosen cloud region (AWS, Google Cloud, Azure, or Vercel) under dedicated VPC, firewall, and IAM boundaries controlled by the project.",
     },
   ]
 

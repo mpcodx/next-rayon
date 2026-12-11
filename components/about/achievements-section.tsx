@@ -6,27 +6,27 @@ import { Users, Trophy, Briefcase, Globe } from "lucide-react"
 const achievements = [
   {
     icon: Trophy,
-    number: "500+",
-    label: "Projects Completed",
-    description: "Successfully delivered across 50+ countries",
+    number: "80+",
+    label: "Projects Delivered",
+    description: "Production websites, SaaS dashboards, LMS platforms, and custom tools shipped for global clients",
   },
   {
     icon: Users,
-    number: "100+",
-    label: "Team Members",
-    description: "Expert developers, designers & strategists",
+    number: "7",
+    label: "Core Engineering Domains",
+    description: "Web, mobile apps, AI/ML, DevOps & cloud, UI/UX design, LMS integrations, and QA automation",
   },
   {
     icon: Briefcase,
     number: "10+",
-    label: "Years of Experience",
-    description: "Building digital solutions since 2015",
+    label: "Years of Engineering",
+    description: "Building and maintaining digital products since 2015",
   },
   {
     icon: Globe,
-    number: "98%",
-    label: "Client Satisfaction",
-    description: "Committed to excellence in every project",
+    number: "Global",
+    label: "Distributed Delivery",
+    description: "Asynchronous & overlapping sprint collaboration from Mohali for teams worldwide",
   },
 ]
 

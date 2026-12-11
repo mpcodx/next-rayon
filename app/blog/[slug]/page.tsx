@@ -255,7 +255,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
               </span>
               <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-gray-300">
                 <Sparkles className="h-3 w-3 text-cyan-400" />
-                Verified Engineering Article
+                Engineering Article
               </span>
             </div>
 

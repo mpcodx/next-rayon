@@ -236,6 +236,31 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       "AI course",
     ],
   },
+  "/tools": {
+    title: "Free Developer & Technical SEO Tools | Rayon Web Solutions",
+    description:
+      "Use free browser-based engineering utilities for JSON-LD, AI crawler policies, Core Web Vitals budgets, and software project scoping.",
+  },
+  "/tools/core-web-vitals-budget": {
+    title: "Core Web Vitals Budget Calculator | Rayon Web Solutions",
+    description:
+      "Estimate mobile loading and interaction risks from page weight, image size, server response time, and third-party scripts.",
+  },
+  "/tools/llms-txt-generator": {
+    title: "llms.txt & AI Crawler Policy Builder | Rayon Web Solutions",
+    description:
+      "Create a curated llms.txt file and review crawler-specific robots.txt rules for your website.",
+  },
+  "/tools/project-estimator": {
+    title: "Software Project Scope Estimator | Rayon Web Solutions",
+    description:
+      "Explore a preliminary software project roadmap based on product scope, integrations, authentication, and quality requirements.",
+  },
+  "/tools/schema-markup-generator": {
+    title: "JSON-LD Schema Markup Generator | Rayon Web Solutions",
+    description:
+      "Create and validate common Schema.org JSON-LD structures, then review safe implementation guidance for Next.js.",
+  },
   "/services/ai-ml": {
     title: "AI & Machine Learning Services | Rayon Web Solutions",
     description:

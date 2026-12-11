@@ -103,8 +103,8 @@ export default function AboutHero() {
                 className="col-span-1 relative overflow-hidden rounded-2xl shadow-xl group border border-gray-700/50"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop"
-                  alt="Team Creativity"
+                  src="/about-us.jpg"
+                  alt="Rayon Web Solutions Engineering Workspace"
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />
@@ -119,8 +119,8 @@ export default function AboutHero() {
                 className="col-span-1 relative overflow-hidden rounded-2xl shadow-xl group border border-gray-700/50"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop"
-                  alt="Office Environment"
+                  src="/projects/p7.png"
+                  alt="Production SaaS Engineering Showcase"
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />

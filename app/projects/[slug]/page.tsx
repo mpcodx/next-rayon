@@ -174,6 +174,18 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
               </div>
 
               <div>
+                <h2 className="text-2xl font-semibold mb-3">Architecture &amp; Engineering Highlights</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  {project.architectureHighlights.map((item) => (
+                    <div key={item.label} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
+                      <h3 className="text-sm font-semibold text-cyan-300 mb-1.5">{item.label}</h3>
+                      <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">{item.detail}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div>
                 <h2 className="text-2xl font-semibold mb-3">Outcomes</h2>
                 <ul className="list-disc pl-5 space-y-2 marker:text-cyan-300 text-gray-300">
                   {project.outcomes.map((item) => (

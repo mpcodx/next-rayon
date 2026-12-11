@@ -33,18 +33,18 @@ export default function SecurityFeatures() {
       icon: <AlertTriangle />,
       title: "Incident Response",
       description:
-        "24/7 monitoring with rapid incident response protocols to detect and mitigate security events quickly.",
+        "Automated error alerting, structured triage runbooks, and rapid remediation workflows for production releases.",
     },
     {
       icon: <RefreshCw />,
       title: "Business Continuity",
       description:
-        "Robust disaster recovery and business continuity plans to ensure minimal downtime in case of incidents.",
+        "Automated database snapshots, multi-region cloud backups, and documented rollback procedures for rapid recovery.",
     },
     {
       icon: <FileCheck />,
-      title: "Compliance Management",
-      description: "Adherence to industry standards and regulations including GDPR, HIPAA, PCI DSS, and SOC 2.",
+      title: "Compliance-Ready Architecture",
+      description: "Engineering controls aligned with GDPR, India DPDP, PCI-tokenized checkout, and audit-logging practices.",
     },
     {
       icon: <Eye />,

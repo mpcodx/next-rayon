@@ -3,6 +3,7 @@ import Link from "next/link"
 import { ArrowRight, ChevronRight } from "lucide-react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { blogPosts } from "@/lib/blog-data"
+import { toolsCatalog } from "@/lib/tools-data"
 import { getPageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = getPageMetadata("/sitemap")
@@ -78,6 +79,15 @@ export default function SitemapPage() {
               </li>
               <li>
                 <Link
+                  href="/tools"
+                  className="flex items-center text-purple-500 hover:text-purple-600 transition-colors"
+                >
+                  <ChevronRight className="h-4 w-4 mr-2" />
+                  Free Developer Tools
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/careers"
                   className="flex items-center text-purple-500 hover:text-purple-600 transition-colors"
                 >
@@ -130,6 +140,31 @@ export default function SitemapPage() {
                   Terms of Use
                 </Link>
               </li>
+            </ul>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader>
+            <CardTitle>Free Developer Tools</CardTitle>
+            <CardDescription>Interactive engineering utilities with practical implementation guides</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {toolsCatalog.map((tool) => (
+                <li key={tool.slug}>
+                  <Link
+                    href={tool.href}
+                    className="group flex items-start justify-between gap-3 rounded-lg border border-gray-200 px-4 py-3 text-sm text-gray-700 hover:border-purple-400 hover:text-purple-600 transition-colors"
+                  >
+                    <span className="inline-flex items-start gap-2">
+                      <ChevronRight className="mt-0.5 h-4 w-4 shrink-0" />
+                      {tool.title}
+                    </span>
+                    <span className="shrink-0 text-xs text-gray-500 group-hover:text-purple-500">{tool.badge}</span>
+                  </Link>
+                </li>
+              ))}
             </ul>
           </CardContent>
         </Card>

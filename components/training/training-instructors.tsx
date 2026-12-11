@@ -4,7 +4,16 @@ import { motion } from "framer-motion"
 import { Badge } from "@/components/ui/badge"
 import { Linkedin, Cloud, Code, Zap, Brain, Lock } from "lucide-react"
 
-const instructors = [
+const instructors: Array<{
+  name: string
+  role: string
+  bio: string
+  initials: string
+  icon: typeof Cloud
+  specialties: string[]
+  social?: { linkedin?: string }
+  gradient: string
+}> = [
   {
     name: "Manpreet Singh",
     role: "Python, Django, DevOps & Docker Expert",
@@ -31,38 +40,29 @@ const instructors = [
   },
   {
     name: "Ajay Kumar",
-    role: "AI/ML & Full Static Developer",
-    bio: "Builds fast static websites and applies AI/ML integrations for intelligent user experiences and workflow automation.",
+    role: "AI/ML & Full-Stack Architect",
+    bio: "Builds high-performance Next.js applications and applies practical AI/ML integrations and technical SEO.",
     initials: "AK",
     icon: Zap,
-    specialties: ["Static Web", "AI Integrations", "Performance"],
-    social: {
-      linkedin: "https://linkedin.com/in/ajay-kumar",
-    },
+    specialties: ["Next.js", "AI Integrations", "Performance"],
     gradient: "from-indigo-600 to-violet-600",
   },
   {
     name: "Anusha Agarwal",
-    role: "Cybersecurity Expert",
-    bio: "Guides learners on secure development, application security testing, risk analysis, and modern threat defense.",
+    role: "Cybersecurity & Compliance Specialist",
+    bio: "Guides learners on secure development, application security testing, threat modeling, and OWASP defense.",
     initials: "AA",
     icon: Lock,
-    specialties: ["App Security", "Threat Modeling", "VAPT"],
-    social: {
-      linkedin: "https://linkedin.com/in/anusha-agarwal",
-    },
+    specialties: ["App Security", "Threat Modeling", "OWASP"],
     gradient: "from-emerald-600 to-cyan-600",
   },
   {
-    name: "Sandeep Verma",
-    role: "MEAN & MERN Stack Expert",
-    bio: "Mentors developers on MongoDB, Express, Angular/React, and Node.js with a strong focus on real-world products.",
-    initials: "SV",
+    name: "Rajeev Kumar",
+    role: "Product & Engineering Delivery Lead",
+    bio: "Mentors developers on agile estimation, sprint planning, code review standards, and real-world client delivery.",
+    initials: "RK",
     icon: Brain,
-    specialties: ["MongoDB", "MEAN", "MERN"],
-    social: {
-      linkedin: "https://linkedin.com/in/sandeep-verma",
-    },
+    specialties: ["Agile Delivery", "Architecture", "Code Review"],
     gradient: "from-amber-600 to-orange-600",
   },
 ]
@@ -128,18 +128,20 @@ export default function TrainingInstructors() {
                   {/* Gradient Overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
 
-                  {/* LinkedIn Icon on Hover */}
-                  <div className="absolute bottom-4 left-0 right-0 flex justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <a
-                      href={instructor.social.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
-                      aria-label={`${instructor.name} LinkedIn`}
-                    >
-                      <Linkedin className="h-5 w-5 text-white" />
-                    </a>
-                  </div>
+                  {/* LinkedIn Icon on Hover (verified links only) */}
+                  {instructor.social?.linkedin ? (
+                    <div className="absolute bottom-4 left-0 right-0 flex justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      <a
+                        href={instructor.social.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bg-white/20 backdrop-blur-sm p-2 rounded-full hover:bg-white/40 transition-all duration-300 border border-white/30"
+                        aria-label={`${instructor.name} LinkedIn`}
+                      >
+                        <Linkedin className="h-5 w-5 text-white" />
+                      </a>
+                    </div>
+                  ) : null}
                 </div>
 
                 {/* Content Section */}

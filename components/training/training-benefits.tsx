@@ -17,33 +17,33 @@ const benefits = [
   },
   {
     icon: <Briefcase className="h-10 w-10 text-green-500" />,
-    title: "Job Placement",
-    description: "Access our network of hiring partners and receive career guidance to land your dream tech job.",
+    title: "Interview & Portfolio Prep",
+    description: "Structured mock interviews, resume feedback, and GitHub portfolio reviews to prepare for engineering roles.",
   },
   {
     icon: <Award className="h-10 w-10 text-purple-500" />,
-    title: "Industry Certification",
-    description: "Earn recognized certifications that validate your skills to potential employers.",
+    title: "Completion Certificate",
+    description: "Receive a project-backed course completion certificate documenting your capstone work and technical skills.",
   },
   {
     icon: <Clock className="h-10 w-10 text-red-500" />,
     title: "Flexible Schedule",
-    description: "Choose between full-time, part-time, and weekend courses to fit your busy lifestyle.",
+    description: "Choose between full-time, part-time, and weekend cohorts to fit alongside university or work.",
   },
   {
     icon: <Globe className="h-10 w-10 text-teal-500" />,
     title: "Remote Learning",
-    description: "Access our training programs from anywhere in the world with our virtual classroom.",
+    description: "Join live interactive sessions and guided labs from anywhere through our virtual classroom.",
   },
   {
     icon: <Headphones className="h-10 w-10 text-orange-500" />,
-    title: "Ongoing Support",
-    description: "Get lifetime access to course materials and community support even after graduation.",
+    title: "Code & PR Feedback",
+    description: "Receive practical feedback on architecture, clean code, debugging, and deployment workflows.",
   },
   {
     icon: <Shield className="h-10 w-10 text-indigo-500" />,
-    title: "Money-Back Guarantee",
-    description: "We're confident in our training quality. If you're not satisfied, get a full refund within 7 days.",
+    title: "Transparent Curriculum",
+    description: "Clear syllabus milestones, project scopes, and cohort expectations shared upfront before enrollment.",
   },
 ]
 

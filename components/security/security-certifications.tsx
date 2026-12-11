@@ -4,42 +4,42 @@ import { motion } from "framer-motion"
 import { Badge } from "@/components/ui/badge"
 
 export default function SecurityCertifications() {
-  const certifications = [
+  const standards = [
     {
-      name: "ISO 27001",
+      name: "OWASP Top 10 & ASVS Alignment",
       description:
-        "Information Security Management System (ISMS) certification ensuring systematic approach to managing sensitive company information.",
-      category: "Information Security",
+        "Application codebases are reviewed against OWASP Top 10 risks including injection, broken access control, SSRF, and insecure deserialization.",
+      category: "Application Security",
     },
     {
-      name: "SOC 2 Type II",
+      name: "Privacy-by-Design (GDPR & DPDP)",
       description:
-        "Service Organization Control report verifying our controls relevant to security, availability, processing integrity, confidentiality, and privacy.",
-      category: "Compliance",
+        "Data minimization, explicit consent flows, encrypted PII storage, and clear retention policies built for GDPR and India DPDP readiness.",
+      category: "Data Privacy",
     },
     {
-      name: "GDPR Compliant",
+      name: "SOC 2 & ISO 27001 Ready Workflows",
       description:
-        "Full compliance with the General Data Protection Regulation for handling personal data of EU citizens.",
-      category: "Data Protection",
+        "Engineering controls—audit logging, least-privilege IAM, branch protection, and change tracking—structured for client compliance programs.",
+      category: "Engineering Governance",
     },
     {
-      name: "PCI DSS",
+      name: "Payment Gateway Best Practices",
       description:
-        "Payment Card Industry Data Security Standard compliance for organizations that handle credit card information.",
-      category: "Payment Security",
+        "Zero raw card-data storage using tokenized hosted checkouts (Stripe, Razorpay, PayPal) and webhook signature verification.",
+      category: "Payment Flows",
     },
     {
-      name: "HIPAA Compliant",
+      name: "Healthcare Data Architecture",
       description:
-        "Health Insurance Portability and Accountability Act compliance for protecting sensitive patient health information.",
-      category: "Healthcare",
+        "Tenant isolation, encrypted backups, and strict role-based access controls designed for teams building regulated healthcare systems.",
+      category: "Access Control",
     },
     {
-      name: "NIST Cybersecurity Framework",
+      name: "NIST-Informed Risk Controls",
       description:
-        "Adherence to the National Institute of Standards and Technology framework for improving critical infrastructure cybersecurity.",
-      category: "Cybersecurity",
+        "Identify, protect, detect, and recover practices applied across cloud infrastructure, secrets management, and CI/CD pipelines.",
+      category: "Infrastructure",
     },
   ]
 
@@ -54,11 +54,10 @@ export default function SecurityCertifications() {
             transition={{ duration: 0.5 }}
           >
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Security <span className="gradient-text">Certifications</span> & Compliance
+              Security <span className="gradient-text">Standards &amp; Compliance Readiness</span>
             </h2>
             <p className="text-xl text-gray-300">
-              We maintain industry-leading certifications and comply with global security standards to ensure your data
-              is protected.
+              We engineer software around recognized security frameworks and privacy principles to support regulated and growth-stage teams.
             </p>
           </motion.div>
         </div>
@@ -70,18 +69,18 @@ export default function SecurityCertifications() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
-          {certifications.map((cert, index) => (
+          {standards.map((item) => (
             <div
-              key={index}
+              key={item.name}
               className="bg-gray-800/50 backdrop-blur-sm p-8 rounded-xl border border-gray-700 hover:border-purple-500/50 transition-all duration-300"
             >
-              <div className="flex justify-between items-start mb-4">
-                <h3 className="text-xl font-semibold">{cert.name}</h3>
-                <Badge variant="outline" className="bg-purple-500/10 text-purple-400 border-purple-500/30">
-                  {cert.category}
+              <div className="flex justify-between items-start gap-3 mb-4">
+                <h3 className="text-xl font-semibold">{item.name}</h3>
+                <Badge variant="outline" className="bg-purple-500/10 text-purple-400 border-purple-500/30 shrink-0">
+                  {item.category}
                 </Badge>
               </div>
-              <p className="text-gray-400">{cert.description}</p>
+              <p className="text-gray-400">{item.description}</p>
             </div>
           ))}
         </motion.div>
@@ -93,9 +92,8 @@ export default function SecurityCertifications() {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="mt-16 text-center"
         >
-          <p className="text-gray-400 max-w-3xl mx-auto">
-            Our security certifications are regularly audited and renewed to ensure we maintain the highest standards of
-            security and compliance in the industry.
+          <p className="text-gray-400 max-w-3xl mx-auto text-sm">
+            When a client engagement requires formal third-party audit attestation (such as ISO 27001 or SOC 2), we align deployment controls, logging, and documentation with your external auditor&apos;s requirements.
           </p>
         </motion.div>
       </div>

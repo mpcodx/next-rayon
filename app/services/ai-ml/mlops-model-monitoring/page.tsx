@@ -4,6 +4,7 @@ import SubServiceProcess from "@/components/services/sub-service-process"
 import SubServiceTechnologies from "@/components/services/sub-service-technologies"
 import SubServiceFAQ from "@/components/services/sub-service-faq"
 import SubServiceCTA from "@/components/services/sub-service-cta"
+import SubServiceBlueprint from "@/components/services/sub-service-blueprint"
 import { getPageMetadata } from "@/lib/seo"
 
 export const metadata = getPageMetadata("/services/ai-ml/mlops-model-monitoring")
@@ -129,6 +130,7 @@ export default function MLOpsModelMonitoringPage() {
       <SubServiceProcess process={process} />
       <SubServiceTechnologies technologies={technologies} color="from-emerald-500 to-teal-500" />
       <SubServiceFAQ faqs={faqs} />
+      <SubServiceBlueprint path="/services/ai-ml/mlops-model-monitoring" />
       <SubServiceCTA />
     </div>
   )

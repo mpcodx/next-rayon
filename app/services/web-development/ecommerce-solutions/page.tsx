@@ -3,6 +3,7 @@ import SubServiceFeatures from "@/components/services/sub-service-features"
 import SubServiceProcess from "@/components/services/sub-service-process"
 import SubServiceTechnologies from "@/components/services/sub-service-technologies"
 import SubServiceCTA from "@/components/services/sub-service-cta"
+import SubServiceBlueprint from "@/components/services/sub-service-blueprint"
 import { getPageMetadata } from "@/lib/seo"
 
 export const metadata = getPageMetadata("/services/web-development/ecommerce-solutions")
@@ -82,6 +83,7 @@ export default function EcommerceSolutionsPage() {
       <SubServiceFeatures features={serviceData.features} />
       <SubServiceProcess process={serviceData.process} />
       <SubServiceTechnologies technologies={serviceData.technologies} color={serviceData.color} />
+      <SubServiceBlueprint path="/services/web-development/ecommerce-solutions" />
       <SubServiceCTA />
     </div>
   )

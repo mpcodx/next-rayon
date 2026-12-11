@@ -20,48 +20,47 @@ export default function CerberSection() {
               <Shield className="h-10 w-10" />
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-              Cerber <span className="gradient-text">Security Integration</span>
+              Security-First <span className="gradient-text">Engineering Standards</span>
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              We partner with Cerber Security to provide enterprise-grade security solutions for all our digital
-              products.
+              Every web, mobile, and AI system we build follows defense-in-depth practices from architecture through deployment.
             </p>
 
             <div className="space-y-4 mb-8">
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-purple-500 mr-3 mt-1" />
+                <CheckCircle className="h-6 w-6 text-purple-500 mr-3 mt-1 shrink-0" />
                 <div>
-                  <h3 className="text-lg font-semibold mb-1">Advanced Threat Protection</h3>
+                  <h3 className="text-lg font-semibold mb-1">OWASP-Aligned Application Hardening</h3>
                   <p className="text-gray-400">
-                    Our solutions include real-time monitoring and protection against the latest cyber threats.
+                    Strict input validation, parameterized queries, CSRF/XSS protections, and role-based access control across APIs.
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-purple-500 mr-3 mt-1" />
+                <CheckCircle className="h-6 w-6 text-purple-500 mr-3 mt-1 shrink-0" />
                 <div>
-                  <h3 className="text-lg font-semibold mb-1">Data Encryption</h3>
+                  <h3 className="text-lg font-semibold mb-1">Encryption &amp; Secrets Hygiene</h3>
                   <p className="text-gray-400">
-                    End-to-end encryption ensures your sensitive data remains secure at all times.
+                    TLS 1.3 in transit, AES-256 at rest, and environment-isolated credentials managed outside source control.
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-purple-500 mr-3 mt-1" />
+                <CheckCircle className="h-6 w-6 text-purple-500 mr-3 mt-1 shrink-0" />
                 <div>
-                  <h3 className="text-lg font-semibold mb-1">Compliance & Certification</h3>
+                  <h3 className="text-lg font-semibold mb-1">Privacy-by-Design Architecture</h3>
                   <p className="text-gray-400">
-                    Our security measures align with recognized standards including GDPR, HIPAA, and ISO 27001.
+                    Data minimization, audit logging, and cloud access controls aligned with GDPR and India DPDP readiness.
                   </p>
                 </div>
               </div>
             </div>
-            <Link href={'/security'}>
-            <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white rounded-full px-8 py-6">
-              Learn More About Our Security
-            </Button>
+            <Link href="/security">
+              <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white rounded-full px-8 py-6">
+                Learn More About Our Security
+              </Button>
             </Link>
           </motion.div>
 
@@ -80,16 +79,15 @@ export default function CerberSection() {
                   <Lock className="h-16 w-16 text-purple-500" />
                 </div>
 
-                <h3 className="text-2xl font-bold mb-4 text-center">Cerber Security Shield</h3>
+                <h3 className="text-2xl font-bold mb-4 text-center">Defense-in-Depth Delivery</h3>
                 <p className="text-gray-400 text-center mb-6">
-                  Our partnership with Cerber Security ensures that all our digital solutions are built with security at
-                  their core.
+                  Automated dependency checks, least-privilege cloud IAM, and encrypted backups built into every release pipeline.
                 </p>
 
-                <div className="flex space-x-2">
-                  <div className="px-4 py-2 bg-gray-800 rounded-full text-sm">GDPR Compliant</div>
-                  <div className="px-4 py-2 bg-gray-800 rounded-full text-sm">ISO 27001</div>
-                  <div className="px-4 py-2 bg-gray-800 rounded-full text-sm">HIPAA Ready</div>
+                <div className="flex flex-wrap justify-center gap-2">
+                  <div className="px-4 py-2 bg-gray-800 rounded-full text-sm">OWASP Top 10</div>
+                  <div className="px-4 py-2 bg-gray-800 rounded-full text-sm">TLS 1.3 &amp; AES-256</div>
+                  <div className="px-4 py-2 bg-gray-800 rounded-full text-sm">Privacy by Design</div>
                 </div>
               </div>
             </div>

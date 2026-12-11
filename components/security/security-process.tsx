@@ -30,18 +30,18 @@ export default function SecurityProcess() {
     {
       title: "Continuous Monitoring",
       description:
-        "Our security operations center provides 24/7 monitoring to detect and respond to security incidents in real-time.",
+        "Automated log aggregation, error tracking, and uptime alerting help teams detect and triage anomalies quickly.",
       details: [
-        "Real-time threat detection and alerting",
-        "Security incident response",
-        "Log analysis and correlation",
-        "Behavioral analytics and anomaly detection",
+        "Error & anomaly alerting",
+        "Structured incident response runbooks",
+        "Centralized audit log collection",
+        "Automated dependency vulnerability checks",
       ],
     },
     {
       title: "Regular Security Updates",
       description:
-        "We perform regular security updates and patches to protect against emerging threats and vulnerabilities.",
+        "We perform regular security updates and dependency patches to protect against emerging threats and vulnerabilities.",
       details: [
         "Scheduled vulnerability assessments",
         "Patch management and updates",
@@ -50,13 +50,13 @@ export default function SecurityProcess() {
       ],
     },
     {
-      title: "Security Auditing",
-      description: "Regular security audits ensure ongoing compliance with industry standards and regulations.",
+      title: "Architecture & Access Reviews",
+      description: "Periodic access and architecture reviews keep permissions, secrets, and cloud controls aligned with best practices.",
       details: [
-        "Compliance audits and reporting",
-        "Security control effectiveness testing",
-        "Policy and procedure reviews",
-        "Security metrics and KPI tracking",
+        "Compliance-readiness documentation",
+        "Least-privilege IAM verification",
+        "Backup & restore drills",
+        "OWASP pre-release checklists",
       ],
     },
   ]

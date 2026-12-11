@@ -56,10 +56,10 @@ export default function TrainingHero() {
           >
             <div className="relative z-10 glass-card rounded-3xl p-6 md:p-8 border border-white/15">
               <div className="grid grid-cols-2 gap-5">
-                <StatCard icon={<GraduationCap className="h-9 w-9 text-cyan-300 mx-auto mb-3" />} value="25+" label="Career Tracks" />
-                <StatCard icon={<Users className="h-9 w-9 text-blue-300 mx-auto mb-3" />} value="1,500+" label="Learners Trained" />
-                <StatCard icon={<Calendar className="h-9 w-9 text-indigo-300 mx-auto mb-3" />} value="Weekly" label="New Batches" />
-                <StatCard icon={<Award className="h-9 w-9 text-amber-300 mx-auto mb-3" />} value="Industry" label="Certifications" />
+                <StatCard icon={<GraduationCap className="h-9 w-9 text-cyan-300 mx-auto mb-3" />} value="15+" label="Structured Courses" />
+                <StatCard icon={<Users className="h-9 w-9 text-blue-300 mx-auto mb-3" />} value="Live" label="Mentor Code Reviews" />
+                <StatCard icon={<Calendar className="h-9 w-9 text-indigo-300 mx-auto mb-3" />} value="4–12 Wk" label="Cohort Duration" />
+                <StatCard icon={<Award className="h-9 w-9 text-amber-300 mx-auto mb-3" />} value="Capstone" label="Portfolio Projects" />
               </div>
 
               <div className="mt-6 rounded-xl border border-cyan-400/20 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 p-4">
